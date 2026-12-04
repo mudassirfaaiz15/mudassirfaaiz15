@@ -183,10 +183,9 @@ Aditya Engineering College
 ## Contribution Activity
 
 <p align="center">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mudassirfaaiz15&custom_title=Mudassir%20Faaiz%20Contribution%20Graph&bg_color=00000000&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true"
-    width="95%"
-  />
+  <a href="https://github.com/mudassirfaaiz15?tab=overview">
+    <img alt="GitHub contribution activity over the past year" src="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/contribution-activity.svg" width="95%">
+  </a>
 </p>
 
 ---
@@ -196,8 +195,7 @@ Aditya Engineering College
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake-dark.svg" width="95%">
+    <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake.svg" width="95%">
   </picture>
 </p>
 

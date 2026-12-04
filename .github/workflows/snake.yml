@@ -1,28 +1,93 @@
-name: Generate Snake Animation
+name: Generate Contribution Graphics
 
 on:
+  push:
+    branches: [main]
   schedule:
-    - cron: "0 */12 * * *"
-
+    - cron: "19 * * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graphics
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate GitHub Contribution Snake
-        uses: Platane/snk/svg-only@v3
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3.5.0
         with:
-          github_user_name: mudassirfaaiz15
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%238254d4
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23bc8cff
 
-      - name: Push Snake Animation
+      - name: Generate contribution activity chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f login="$PROFILE_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionCount contributionLevel } }
+                  }
+                }
+              }
+            }
+          ' > "$RUNNER_TEMP/contributions.json"
+
+          python3 - "$RUNNER_TEMP/contributions.json" <<'PY'
+          import json
+          import sys
+          from datetime import date
+          from xml.etree.ElementTree import Element, SubElement, ElementTree
+
+          with open(sys.argv[1], encoding="utf-8") as source:
+              calendar = json.load(source)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+
+          weeks = calendar["weeks"]
+          width = 32 + len(weeks) * 15
+          svg = Element("svg", xmlns="http://www.w3.org/2000/svg", viewBox=f"0 0 {width} 152", role="img")
+          SubElement(svg, "title").text = "GitHub contribution activity over the past year"
+          SubElement(svg, "style").text = """
+          .card { fill: #0d1117; }
+          text { fill: #e6edf3; font: 14px system-ui, sans-serif; }
+          .NONE { fill: #21262d; }
+          .FIRST_QUARTILE { fill: #0e4429; }
+          .SECOND_QUARTILE { fill: #006d32; }
+          .THIRD_QUARTILE { fill: #26a641; }
+          .FOURTH_QUARTILE { fill: #39d353; }
+          """
+          SubElement(svg, "rect", {"class": "card", "width": str(width), "height": "152", "rx": "8"})
+          total = calendar["totalContributions"]
+          SubElement(svg, "text", x="16", y="24").text = f"{total:,} contributions in the past year"
+          for column, week in enumerate(weeks):
+              for day in week["contributionDays"]:
+                  row = (date.fromisoformat(day["date"]).weekday() + 1) % 7
+                  square = SubElement(svg, "rect", {
+                      "x": str(16 + column * 15), "y": str(38 + row * 15),
+                      "width": "12", "height": "12", "rx": "2",
+                      "class": day["contributionLevel"],
+                  })
+                  SubElement(square, "title").text = f'{day["date"]}: {day["contributionCount"]} contributions'
+
+          ElementTree(svg).write("dist/contribution-activity.svg", encoding="utf-8")
+          PY
+
+      - name: Publish contribution graphics
         uses: crazy-max/ghaction-github-pages@v3
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
