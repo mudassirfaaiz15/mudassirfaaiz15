@@ -1,170 +1,42 @@
-<!-- ====================== PROFILE VISITOR COUNTER ====================== -->
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=mudassirfaaiz15&label=Profile%20Views&color=1F6FEB&style=flat" />
-</p>
+# Mohammed Mudassir Faaiz
 
-<!-- ====================== TYPING ANIMATION ====================== -->
-<p align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&lines=Cloud+%26+DevOps+Engineer;AWS+Automation+Builder;Full-Stack+Developer;Infrastructure+as+Code+Enthusiast;Building+Scalable+Cloud-Native+Systems"
-  />
-</p>
+**Cloud & DevOps · AWS Certified Developer – Associate · B.Tech IT, Class of 2027**
 
-<!-- ====================== HEADER ====================== -->
-<h1 align="center">Mohammed Mudassir Faaiz</h1>
+I’m an Information Technology student at Aditya Engineering College. I build tools that automate AWS infrastructure, flag idle resources, and make cloud costs easier to track. I’m interested in cloud engineering, DevOps, and infrastructure automation roles.
 
-<h3 align="center">
-Cloud & DevOps Enthusiast • AWS Automation Builder • Full-Stack Developer
-</h3>
+[Portfolio](https://mudassir-faaiz.vercel.app/) · [Résumé](https://mudassir-faaiz.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mudassirfaaiz15/) · [Email](mailto:mudassirfaaiz@gmail.com)
 
----
+## Selected Projects
 
-## About Me
-
-I am a **B.Tech Information Technology student** passionate about building scalable systems, automating workflows, and developing cloud-native applications.
-
-### Interests
-- Cloud Computing & DevOps
-- Infrastructure Automation
-- CI/CD Pipelines
-- Full-Stack Development
-- FinOps & Cloud Governance
-- Backend System Design
-
-I enjoy transforming ideas into production-grade solutions focused on scalability, observability, security, and optimization.
-
----
-
-## Achievements & Leadership
-
-<p align="left">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-Campus%20Mantri-darkgreen?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</p>
-
-### GeeksforGeeks Campus Mantri
-- Promoting DSA, Competitive Programming, and Core CS learning
-- Organizing technical workshops and peer-learning sessions
-- Supporting student developer communities
-
-### Google DevFest Participant
-- Participated in sessions on scalable systems, cloud, and modern development practices
-
----
-
-## Tech Stack
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,typescript" />
-</p>
-
-### Frontend & Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,vite" />
-</p>
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-### Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=postman,figma,vscode" />
-</p>
-
----
+| Project | What I built |
+| --- | --- |
+| [FinOps Cloud Immunity](https://github.com/mudassirfaaiz15/FinOps-Cloud-Immunity) | A serverless AWS tool that finds idle resources, checks tags, and sends email reports with cleanup options. Built with Lambda, EventBridge, and SES. |
+| [ConsoleSensei Cloud Ops](https://github.com/mudassirfaaiz15/Multi-Cloud-Infrastructure-Intelligence-Platform) · [Demo](https://multi-cloud-infrastructure-intellig-sage.vercel.app/) | An AWS operations dashboard for reviewing resource inventory, spending, and security findings. Claude integration lets users ask questions about their infrastructure in plain language. |
+| [Fasal Sathi](https://github.com/mudassirfaaiz15/FASAL_SATHI) · [Demo](https://fasal-sathi.vercel.app/) | A multilingual farming assistant that combines crop-photo analysis, weather forecasts, and market data using Next.js, Gemini, and OpenWeatherMap. |
 
 ## Experience
 
-### AWS DevOps Intern — Technical Hub  
-**May 2025 – July 2025**
+- **AWS DevOps Intern (Extended), Technical Hub** · May–July 2026. Deployed Docker and Kubernetes workloads, cut manual setup time by 60% with Terraform, and built cost and performance alerts using CloudWatch, Lambda, and SNS.
+- **AWS DevOps Intern, Technical Hub** · May–July 2025. Worked with EC2, S3, and IAM and reviewed 10+ resource usage patterns. Identified changes estimated to reduce projected infrastructure costs by 18%.
+- **Generative AI with IBM Cloud Intern** · May–July 2025. Built an LLM-powered chatbot and refined prompts to improve responses in context.
 
-- Worked with AWS EC2, S3, IAM, and cloud infrastructure workflows
-- Analyzed AWS resource utilization and optimization strategies
-- Contributed to automation-driven cloud operations
-- Learned cloud governance and monitoring practices
+## Technical Skills
 
----
-
-### Java Intern — Brain O Vision, Hyderabad  
-**May 2025 – July 2025**
-
-- Built responsive frontend components using HTML, CSS, and JavaScript
-- Debugged UI and backend integration issues
-- Participated in feature implementation and requirement discussions
-
----
-
-## Featured Projects
-
-### FinOps – Cloud Immunity System
-**AWS Lambda • EC2 • S3 • EventBridge • SES • Python**
-
-- Automated detection of unused AWS resources
-- Improved cloud cost efficiency and resource optimization
-- Implemented modular and scalable cloud architecture
-- Applied IAM best practices and automation workflows
-
-Repository:
-```bash
-https://github.com/mudassirfaaiz15/Cloud-Immunity-System-
-```
-
----
-
-### Fasal Sathi – AI Powered Multilingual Crop Platform
-**Python • TensorFlow • Computer Vision • Web Speech API**
-
-- AI-powered crop advisory and disease detection platform
-- Multilingual voice interaction support
-- Integrated weather, crop, and market insights
-- Focused on accessibility for rural users
-
----
-
-### Dev Flow Guardian – Developer Productivity Dashboard
-**React • Tailwind CSS • TypeScript • Supabase • Vercel**
-
-- Built a SaaS-style developer productivity dashboard
-- Added onboarding systems and AI mentor features
-- Optimized performance and deployment workflows
-- Implemented CI/CD using GitHub and Vercel
-
----
-
-## Education
-
-### B.Tech – Information Technology  
-Aditya Engineering College  
-2023 – Present  
-
-**CGPA: 8.21**
-
----
+- **Cloud & DevOps** · AWS, Terraform, Docker, Kubernetes, Linux, GitHub Actions
+- **Automation & Backend** · Python, Boto3, REST APIs, Lambda, EventBridge, CloudWatch
+- **Application Development** · Java, JavaScript, React, Next.js, MySQL, MongoDB, Claude API, Gemini API
 
 ## Certifications
 
-- AWS Cloud Practitioner Essentials
-- Oracle Cloud Infrastructure Foundations Associate
-- Oracle Fusion AI Agent Studio Foundations Associate
+- [AWS Certified Developer – Associate](https://cp.certmetrics.com/amazon/en/public/verify/credential/c6080f0455fb4bda954f34ef3f028261)
+- [Python Essentials 1 · Cisco](https://www.credly.com/badges/f21283d3-adce-4415-a8c6-b1aabee754fa)
+- [Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=5766A357E939360C34395C29D87A1B4254F7A524F6E2F9CD448D106D52C8B800)
+- [Oracle Fusion AI Agent Studio Certified Foundations Associate (Rel 1)](https://catalog-education.oracle.com/ords/certview/sharebadge?id=0C7EF36CF1EFD46299B9C746AC18A2A3DE468C7CCEC9D062071CA2C575E5A6D9)
 
----
+## Community
 
-## Currently Exploring
-
-- Terraform & Infrastructure as Code
-- Advanced CI/CD Pipelines
-- AWS Billing & Cost Explorer APIs
-- Kubernetes & Container Orchestration
-- System Design & Scalable Backend Architectures
-
----
+- **Top 25 Team, GDG Vizag Hackathon 2026**
+- **GeeksforGeeks Campus Mantri** · Led student outreach and technical community activities.
 
 ## GitHub Analytics
 
@@ -197,24 +69,4 @@ Aditya Engineering College
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake-dark.svg">
     <img alt="Animated snake traversing my GitHub contribution calendar" src="https://raw.githubusercontent.com/mudassirfaaiz15/mudassirfaaiz15/output/github-contribution-grid-snake.svg" width="95%">
   </picture>
-</p>
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://github.com/mudassirfaaiz15">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-
-  <a href="https://linkedin.com/in/mudassirfaaiz15">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Automate smart. Build scalable. Optimize continuously.</i>
 </p>
